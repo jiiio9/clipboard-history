@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.venv/
+venv/
+*.egg-info/
+
+# PyInstaller / build output
+build/
+dist/
+*.spec.bak
+*.exe
+*.dll
+*.pkg
+
+# runtime data / local config
+*.db
+*.db-wal
+*.db-shm
+.clipboard-history/
+.env
+.env.*
+
+# logs & caches
+*.log
+.pytest_cache/
+.coverage
+htmlcov/
+
+# editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
